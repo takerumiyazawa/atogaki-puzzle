@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><title>あとがき</title>
+<meta name="claude:search" content="象が歩いた跡は海になり、鯨が泳いだ跡は陸になる。陸と海でけっして出会えない二者を動かし、たがいの跡を道にして行き先へ届けるパズルゲーム。手で並べた42面と終章、解けることを確かめながら端末の中で作られ続ける無限の面。スワイプ、タップ、キーボードで遊べる。">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" id="theme" content="#ffffff">
+<style>/*CSS*/</style></head>
+<body data-mode="title">
+<div id="pad" aria-label="盤面。矢印キーで動かし、スペースで象と鯨を切り替える" role="img"><canvas id="c"></canvas></div>
+<div id="grain" aria-hidden="true"></div>
+<div id="title"><h1>あとがき</h1><button id="start">はじめる</button></div>
+<header id="top" hidden><button class="ic" id="map" title="海図 (M)" aria-label="海図をひらく"><svg viewBox="0 0 24 24"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2zM9 4v14M15 6v14"/></svg></button><div id="name"></div></header>
+<button class="ic" id="snd" aria-label="音を消す"><svg viewBox="0 0 24 24"><path d="M4 9.5h3.5L12 5.5v13l-4.500-4H4z"/><path class="w" d="M15.500 9.200q2 2.800 0 5.600M18 7q3.600 5 0 10"/><path class="x" d="M15.500 9.500l5 5M20.500 9.500l-5 5"/></svg></button>
+<div id="say" role="status" aria-live="polite"></div>
+<nav id="tools" hidden>
+<button class="ic" id="swap" title="切り替え (スペース)" aria-label="象と鯨を切り替える"><svg viewBox="0 0 24 24"><path d="M4 9h14l-4-4M20 15H6l4 4"/></svg></button>
+<button class="ic" id="undo" title="戻す (Z)" aria-label="一手戻す"><svg viewBox="0 0 24 24"><path d="M9 5L4 10l5 5M4.500 10H14a5.500 5.500 0 010 11h-3"/></svg></button>
+<button class="ic" id="redo" title="やり直す (R)" aria-label="はじめからやり直す"><svg viewBox="0 0 24 24"><path d="M19.500 12a7.500 7.500 0 11-2.300-5.400M17.800 2.800v4.300h-4.300"/></svg></button>
+<button class="ic" id="hint" title="ヒント (H)" aria-label="ヒント"><svg viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M9 15.500c0-2-3-3.200-3-6.500a6 6 0 0112 0c0 3.300-3 4.500-3 6.500z"/></svg></button></nav>
+<div id="foot" hidden><div id="label"></div><button id="afterword" hidden>あとがきを読む</button><button id="more" hidden>つづきを描く</button></div>
+<section id="end" hidden><h2>跡描き</h2><div id="endtext"></div><div class="row"><button id="endmore">つづきを描く</button><button id="endmap">海図を見る</button></div></section>
+<script>/*JS*/</script></body></html>

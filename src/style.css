@@ -1,0 +1,28 @@
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}[hidden]{display:none!important}
+html,body{height:100%;overflow:hidden;background:var(--paper);color:var(--sea);font-family:Body,sans-serif;overscroll-behavior:none;user-select:none;-webkit-user-select:none;touch-action:none;transition:background .8s}
+#pad,canvas{position:fixed;inset:0;width:100%;height:100%;touch-action:none;display:block}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;touch-action:manipulation;min-height:48px;min-width:48px}
+button:focus-visible{outline:3px solid var(--sea);outline-offset:3px}
+.ic{width:52px;height:52px;border-radius:17px 14px 18px 13px;background:var(--paper);display:grid;place-items:center;transition:transform .12s,background .5s}
+.ic:active{transform:scale(.9)}.ic svg{width:27px;height:27px;fill:none;stroke:currentColor;stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round}
+#top{position:fixed;left:max(8px,env(safe-area-inset-left));right:68px;top:max(6px,env(safe-area-inset-top));display:flex;align-items:center;gap:10px;pointer-events:none}#top button{pointer-events:auto}
+#name{font-family:Head;font-size:26px;letter-spacing:.04em}
+#snd{position:fixed;right:max(8px,env(safe-area-inset-right));top:max(6px,env(safe-area-inset-top))}#snd .x{display:none}#snd[aria-pressed=true] .x{display:inline}#snd[aria-pressed=true] .w{display:none}
+#tools{position:fixed;left:0;right:0;bottom:max(14px,env(safe-area-inset-bottom));display:flex;justify-content:center;gap:12px;pointer-events:none}#tools button{pointer-events:auto;width:60px;height:56px;background:var(--sea);color:var(--paper)}
+#undo.call{animation:call .6s ease-in-out 4}@keyframes call{50%{transform:translateY(-8px)}}
+#say{position:fixed;left:50%;bottom:calc(max(14px,env(safe-area-inset-bottom)) + 66px);transform:translate(-50%,8px);max-width:92vw;padding:7px 16px;background:var(--paper);border-radius:14px;font-size:16px;font-weight:700;opacity:0;transition:opacity .25s,transform .25s;pointer-events:none;white-space:nowrap}#say.on{opacity:1;transform:translate(-50%,0)}
+#title{position:fixed;inset:0;pointer-events:none}
+h1{position:absolute;left:clamp(18px,5vw,72px);top:clamp(64px,9vh,96px);font:400 clamp(70px,17.500vmin,190px)/1.040 Head;color:var(--paper);letter-spacing:-.02em;writing-mode:vertical-rl;paint-order:stroke;-webkit-text-stroke:.14em var(--sea)}
+#start{pointer-events:auto;position:absolute;right:clamp(18px,5vw,72px);bottom:clamp(28px,7vh,70px);background:var(--paper);color:var(--sea);font:400 26px Head;padding:14px 34px 16px;border-radius:26px 20px 28px 19px;transition:transform .15s}#start:hover{transform:translateY(-3px)}#start:active{transform:scale(.95)}
+#foot{position:fixed;left:0;right:0;bottom:max(12px,env(safe-area-inset-bottom));display:flex;flex-wrap:wrap;gap:8px 14px;justify-content:center;align-items:center;font-size:16px;font-weight:700;pointer-events:none}#foot button{pointer-events:auto}
+#foot button,#end button{background:var(--sea);color:var(--paper);padding:8px 22px;border-radius:16px 13px 17px 12px;font-weight:700;font-size:16px}
+#end{position:fixed;color:var(--paper);left:clamp(18px,5vw,80px);top:0;bottom:0;width:min(430px,38vw);display:flex;flex-direction:column;justify-content:center;gap:22px;animation:rise 2.500s 2.200s both}@keyframes rise{from{opacity:0}}
+h2{font:400 clamp(46px,6vw,84px)/1.100 Head}#endtext p{font-size:17px;line-height:1.900;margin-bottom:10px;font-weight:700}#endtext b{font:400 25px Head;padding:0 .15em}
+#end button{background:var(--paper);color:var(--sea)}.row{display:flex;gap:12px;flex-wrap:wrap}
+@media(max-width:800px){#end{left:20px;right:20px;width:auto;top:auto;bottom:max(18px,env(safe-area-inset-bottom));gap:10px}h2{font-size:44px}#endtext p{font-size:15px;line-height:1.700;margin-bottom:4px}}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-delay:0s!important;transition-duration:.01s!important}}
+#grain{position:fixed;inset:0;pointer-events:none;opacity:.28}
+body[data-mode=fin] #name,body[data-mode=end] #name{color:var(--paper)}
+body[data-mode=fin] #tools button{background:var(--paper);color:var(--sea)}
+#say.big{font:400 34px Head;padding:6px 20px 10px}
+body[data-mode=fin] #name{paint-order:stroke;-webkit-text-stroke:.24em var(--sea)}
